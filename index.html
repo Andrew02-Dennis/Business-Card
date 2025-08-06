@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Andrew's Card</title>
+<style>
+  body {
+    background: #eaeaea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  .business-card {
+    background: white;
+    width: 340px;
+    height: 190px;
+    padding: 6px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #ccc;
+  }
+
+  .top-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+  }
+
+  .name-block .name {
+    font-weight: 700;
+    color: #111;
+  }
+
+  .title {
+    color: #222;
+    margin-top: 2px;
+    font-weight: 700;
+  
+  }
+
+  .contact {
+    text-align: right;
+    line-height: 1.3;
+    color: #111;
+    padding-top: 2px;
+  }
+
+  .contact .phone {
+    font-weight: 700;
+  }
+
+  .contact .email {
+    font-weight: 700;
+    padding-top: 2.6px;
+
+  }
+
+  .logo {
+    text-align: center;
+    font-size: 2.75rem;
+    font-weight: 400;
+    line-height: 1;
+    padding-right:10px;
+  }
+
+  .logo .safe {
+    color: rgb(0, 162, 255);
+  }
+
+  .logo .it {
+    color: black;
+    font-weight:600
+  }
+
+  .tagline {
+    text-align: center;
+    font-size: 0.7rem;
+    color: #111;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-top: 4px;
+    padding-right:10px;
+  }
+
+  .address {
+    text-align: center;
+    font-size: 12px;
+    color: #111;
+    margin-top: 10px;
+    font-weight: 500;
+    padding-right:10px;
+    padding-bottom: 17px;
+  }
+</style>
+</head>
+<body>
+  <div class="business-card">
+    <div class="top-row">
+      <div class="name-block">
+        <div class="name">Andrew Dennis</div>
+        <div class="title">IT Specialist</div>
+      </div>
+      <div class="contact">
+        <div class="phone">864-593-4479</div>
+        <div class="email">andrew@safeitms.com</div>
+      </div>
+    </div>
+    <div>
+      <div class="logo">
+        <span class="safe">safe</span><span class="it">IT</span>
+      </div>
+      <div class="tagline">Managed Services</div>
+    </div>
+    <div class="address">
+      101 Kiowa Lane, Piedmont, SC 29673
+    </div>
+  </div>
+</body>
+</html>
